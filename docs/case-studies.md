@@ -23,7 +23,7 @@ Initial stories use the existing portfolio copy and the following project source
 - **REC:** local recording/storage/editor/export source; IndexedDB and OPFS in `src/storage/draft-store.ts`, operation locks, shared `renderCompositionFrame` in preview and WebM export, project package dependencies.
 - **хочеца:** project README, package dependencies, Telegram authentication source, and wish-reservation migration. Product features include public/unlisted/private boards, cross-device access, compressed uploads and reservations.
 - **BeautyBomb Delivery:** project README, `src/app/createGame.ts`, and the portfolio embed bridge. It is explicitly an independent portfolio concept, not a commissioned brand campaign.
-- **Bydenisovna:** the live RU and EN home pages, project gallery, and published Astro assets. The cover uses the original home-page lamp, frame, palette, and typeface.
+- **Bydenisovna:** the live RU and EN home pages, project gallery, and published Astro assets. The cover uses the original home-page lamp, frame, and palette, with the [Noto Emoji woman artist artwork](https://github.com/googlefonts/noto-emoji/blob/main/2D/svg/emoji_u1f469_200d_1f3a8.svg) by Google, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), scaled and placed inside the frame.
 
 Do not add adoption, performance or business metrics without supporting evidence. Do not infer a project's stack from the global portfolio stack.
 

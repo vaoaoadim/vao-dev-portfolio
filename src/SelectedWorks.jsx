@@ -17,9 +17,9 @@ const PROJECT_COVERS = {
     png: "/assets/selected-works/rec-cover-v1.png",
   },
   bydenisovna: {
-    avif: "/assets/selected-works/bydenisovna-cover-v1.avif",
-    webp: "/assets/selected-works/bydenisovna-cover-v1.webp",
-    png: "/assets/selected-works/bydenisovna-cover-v1.png",
+    avif: "/assets/selected-works/bydenisovna-cover-v2.avif",
+    webp: "/assets/selected-works/bydenisovna-cover-v2.webp",
+    png: "/assets/selected-works/bydenisovna-cover-v2.png",
   },
   beautybomb: {
     avif: "/assets/selected-works/beautybomb-delivery-cover-v1.avif",

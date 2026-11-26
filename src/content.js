@@ -123,12 +123,12 @@ export const copy = {
           id: "bydenisovna",
           title: "BYDENISOVNA",
           cover: "bydenisovna",
-          coverAlt: "An illustrated floor lamp beside an ornate frame with the Bydenisovna title on a powder-blue background",
+          coverAlt: "An illustrated floor lamp beside an ornate frame with a woman artist emoji on a powder-blue background",
           href: "https://bydenisovna.ru/en/",
           type: "PORTFOLIO WEBSITE / 2026",
           description:
-            "A portfolio website for graphic designer Olesya Usova, with an interactive lamp and a gallery of framed projects.",
-          color: "blue",
+            "A portfolio website for a graphic designer, with an interactive lamp and a gallery of framed projects.",
+          color: "red",
         },
         {
           id: "hochetsa",
@@ -439,12 +439,12 @@ export const copy = {
           id: "bydenisovna",
           title: "BYDENISOVNA",
           cover: "bydenisovna",
-          coverAlt: "Рисованная лампа рядом с фигурной рамкой с надписью Bydenisovna на голубом фоне",
+          coverAlt: "Рисованная лампа рядом с фигурной рамкой с эмодзи художницы на голубом фоне",
           href: "https://bydenisovna.ru/ru/",
           type: "САЙТ-ПОРТФОЛИО / 2026",
           description:
-            "Сайт-портфолио графического дизайнера Олеси Усовой с интерактивной лампой и галереей работ в фигурных рамках.",
-          color: "blue",
+            "Сайт-портфолио графического дизайнера с интерактивной лампой и галереей работ в фигурных рамках.",
+          color: "red",
         },
         {
           id: "hochetsa",

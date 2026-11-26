@@ -27,7 +27,7 @@ export const caseStories = {
   bydenisovna: {
     stack: ["Astro", "JavaScript", "CSS"],
     ru: {
-      overview: ["Личное портфолио графического дизайнера Олеси Усовой. На первом экране дизайнер знакомится с посетителем, а ниже работы собраны в галерею, где у каждого проекта своя рамка и отдельная страница."],
+      overview: ["Личное портфолио графического дизайнера. На первом экране дизайнер знакомится с посетителем, а ниже работы собраны в галерею, где у каждого проекта своя рамка и отдельная страница."],
       challenge: ["Собрать авторскую графику, анимацию и проекты в одном сайте. Первый экран должен задавать характер портфолио, а галерея — помогать быстро выбрать работу и рассмотреть её подробнее."],
       keyProblems: [
         { title: "Свет и тёмная тема", text: "На большом экране за смену темы отвечает иллюстрированная лампа со шнурком. Выбранная тема сохраняется в браузере и применяется при открытии страниц проектов." },
@@ -40,7 +40,7 @@ export const caseStories = {
       outcome: ["Опубликованный сайт на bydenisovna.ru объединяет знакомство с дизайнером, галерею, страницы проектов и контакты в двух языковых версиях."],
     },
     en: {
-      overview: ["A personal portfolio for graphic designer Olesya Usova. The opening screen introduces the designer, followed by a gallery where each project has its own illustrated frame and page."],
+      overview: ["A personal portfolio for a graphic designer. The opening screen introduces the designer, followed by a gallery where each project has its own illustrated frame and page."],
       challenge: ["Bring original illustration, motion, and project work together on one site. The opening screen sets the tone, while the gallery helps visitors choose a project and explore it in detail."],
       keyProblems: [
         { title: "Lighting and dark mode", text: "On larger screens, an illustrated pull-cord lamp switches the theme. The browser remembers the choice and applies it when opening project pages." },

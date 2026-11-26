@@ -1559,10 +1559,6 @@ a {
   background: var(--work-case-red);
 }
 
-.work-case--blue {
-  background: #7ca2ca;
-}
-
 .work-case--soon {
   grid-template-rows: 1fr;
   place-items: center;
@@ -1693,6 +1689,22 @@ a {
 .work-case__cover-image {
   object-fit: cover;
   object-position: 50% 50%;
+}
+
+.work-case__visual:has(> [data-case-id="bydenisovna"]) {
+  container-type: size;
+}
+
+.work-case__preview[data-case-id="bydenisovna"] {
+  max-width: min(100cqw, calc(100cqh * 1.6));
+}
+
+.work-case__preview-canvas[data-cover="bydenisovna"] {
+  background: #7ca2ca;
+}
+
+[data-cover="bydenisovna"] .work-case__cover-image {
+  object-fit: contain;
 }
 
 .work-case__preview-file,
