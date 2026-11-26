@@ -2,10 +2,10 @@ import { sitePath } from "./sitePath.js";
 
 // Only published/interactive projects get a case page. Gallery placeholders do not.
 export const caseSlugs = {
+  bydenisovna: "bydenisovna",
   hochetsa: "hochesa",
   rec: "rec",
   cache: "beautybomb-delivery",
-  planer: "planer",
 };
 
 export const casePath = (id) => caseSlugs[id] ? sitePath(`/work/${caseSlugs[id]}`) : null;

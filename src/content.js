@@ -120,6 +120,17 @@ export const copy = {
       playGame: "Open and play {title}",
       cases: [
         {
+          id: "bydenisovna",
+          title: "BYDENISOVNA",
+          cover: "bydenisovna",
+          coverAlt: "An illustrated floor lamp beside an ornate frame with the Bydenisovna title on a powder-blue background",
+          href: "https://bydenisovna.ru/en/",
+          type: "PORTFOLIO WEBSITE / 2026",
+          description:
+            "A portfolio website for graphic designer Olesya Usova, with an interactive lamp and a gallery of framed projects.",
+          color: "blue",
+        },
+        {
           id: "hochetsa",
           title: "ХОЧЕЦА",
           cover: "hochetsa",
@@ -153,18 +164,6 @@ export const copy = {
           description:
             "An independent portfolio concept for a BeautyBomb browser game, built with Phaser 3.90.",
           color: "red",
-        },
-        {
-          id: "planer",
-          title: "PLÄNER",
-          cover: "planer",
-          coverAlt:
-            "Pläner weekly planner interface with tasks, calendar, habit tracking, and statistics",
-          href: "https://planer-eight.vercel.app",
-          type: "WEEKLY PLANNER / 2026",
-          description:
-            "A cozy weekly planner for tasks, sleep, mood, energy, habits, calendar, and personal statistics with automatic data saving.",
-          color: "orange",
         },
         {
           id: "soon",
@@ -437,6 +436,17 @@ export const copy = {
       playGame: "Открыть и сыграть в {title}",
       cases: [
         {
+          id: "bydenisovna",
+          title: "BYDENISOVNA",
+          cover: "bydenisovna",
+          coverAlt: "Рисованная лампа рядом с фигурной рамкой с надписью Bydenisovna на голубом фоне",
+          href: "https://bydenisovna.ru/ru/",
+          type: "САЙТ-ПОРТФОЛИО / 2026",
+          description:
+            "Сайт-портфолио графического дизайнера Олеси Усовой с интерактивной лампой и галереей работ в фигурных рамках.",
+          color: "blue",
+        },
+        {
           id: "hochetsa",
           title: "ХОЧЕЦА",
           cover: "hochetsa",
@@ -470,18 +480,6 @@ export const copy = {
           description:
             "Независимый концепт браузерной игры для BeautyBomb, созданный на Phaser 3.90.",
           color: "red",
-        },
-        {
-          id: "planer",
-          title: "PLÄNER",
-          cover: "planer",
-          coverAlt:
-            "Интерфейс недельного планера Pläner с задачами, календарём, привычками и статистикой",
-          href: "https://planer-eight.vercel.app",
-          type: "НЕДЕЛЬНЫЙ ПЛАНЕР / 2026",
-          description:
-            "Уютный недельный планер для задач, сна, настроения, энергии, привычек, календаря и личной статистики.",
-          color: "orange",
         },
         {
           id: "soon",

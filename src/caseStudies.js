@@ -24,6 +24,35 @@ export const caseStudyCopy = {
 // Destinations, titles and existing summaries stay in copy.works.cases.
 // Optional story fields are omitted when there is no verified project information.
 export const caseStories = {
+  bydenisovna: {
+    stack: ["Astro", "JavaScript", "CSS"],
+    ru: {
+      overview: ["Личное портфолио графического дизайнера Олеси Усовой. На первом экране дизайнер знакомится с посетителем, а ниже работы собраны в галерею, где у каждого проекта своя рамка и отдельная страница."],
+      challenge: ["Собрать авторскую графику, анимацию и проекты в одном сайте. Первый экран должен задавать характер портфолио, а галерея — помогать быстро выбрать работу и рассмотреть её подробнее."],
+      keyProblems: [
+        { title: "Свет и тёмная тема", text: "На большом экране за смену темы отвечает иллюстрированная лампа со шнурком. Выбранная тема сохраняется в браузере и применяется при открытии страниц проектов." },
+        { title: "Галерея и разборы работ", text: "Индивидуальные рамки помогают различать проекты. Из галереи можно перейти на отдельную страницу с материалами проекта." },
+        { title: "Русская и английская версии", text: "У каждой языковой версии свой адрес. При входе с корневой страницы сайт выбирает язык браузера, а переключатель позволяет изменить выбор." },
+      ],
+      decisions: [
+        { constraint: "Первый экран должен работать с разными пропорциями экрана и настройками движения.", decision: "Композиция перестраивается на узких экранах. Сайт учитывает настройку уменьшенного движения при запуске видео и анимации.", effect: "Знакомство с дизайнером и переход к работам остаются доступны на телефоне и при уменьшенном движении." },
+      ],
+      outcome: ["Опубликованный сайт на bydenisovna.ru объединяет знакомство с дизайнером, галерею, страницы проектов и контакты в двух языковых версиях."],
+    },
+    en: {
+      overview: ["A personal portfolio for graphic designer Olesya Usova. The opening screen introduces the designer, followed by a gallery where each project has its own illustrated frame and page."],
+      challenge: ["Bring original illustration, motion, and project work together on one site. The opening screen sets the tone, while the gallery helps visitors choose a project and explore it in detail."],
+      keyProblems: [
+        { title: "Lighting and dark mode", text: "On larger screens, an illustrated pull-cord lamp switches the theme. The browser remembers the choice and applies it when opening project pages." },
+        { title: "Gallery and project pages", text: "Individual frames give projects a distinct presence in the gallery. Each frame leads to a dedicated page with project material." },
+        { title: "Russian and English versions", text: "Each language has its own URL. The root page uses the browser language, and visitors can switch languages manually." },
+      ],
+      decisions: [
+        { constraint: "The opening screen needs to account for different display proportions and motion preferences.", decision: "The composition reflows on narrow screens. Video playback and animation respect the reduced-motion preference.", effect: "Visitors can read the introduction and reach the work on phones and with reduced motion enabled." },
+      ],
+      outcome: ["The published site at bydenisovna.ru brings together the designer’s introduction, gallery, project pages, and contact details in two languages."],
+    },
+  },
   hochetsa: {
     stack: ["React", "TypeScript", "Vite", "Telegram Mini Apps API", "Cloudflare Workers", "Cloudflare D1", "dnd kit", "Vitest"],
     ru: {
@@ -114,17 +143,6 @@ export const caseStories = {
         { constraint: "The external iframe and portfolio have separate lifecycles.", decision: "A postMessage bridge connects game activity and closing; the portfolio validates the origin and message source.", effect: "The embedded game opens and closes coherently, with communication restricted to the expected source." },
       ],
       outcome: ["A complete interactive demonstration with responsive controls and a final scene. The case shows game-flow implementation and its integration into a regular web interface."],
-    },
-  },
-  planer: {
-    stack: ["React", "TypeScript", "CSS", "Vercel"],
-    ru: {
-      overview: ["Недельный планер для задач, сна, настроения, энергии, привычек, календаря и личной статистики. Он собирает повседневное планирование в одном интерфейсе."],
-      outcome: ["Рабочий планер с созданием задач и отметкой выполненных дел. Проект демонстрирует организацию повседневных сценариев в адаптивном веб-интерфейсе."],
-    },
-    en: {
-      overview: ["A weekly planner for tasks, sleep, mood, energy, habits, calendar and personal statistics. It brings everyday planning into one interface."],
-      outcome: ["A working planner with task creation and completion tracking. The project demonstrates the organization of everyday routines in a responsive web interface."],
     },
   },
 };

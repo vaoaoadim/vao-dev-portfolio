@@ -16,11 +16,10 @@ const PROJECT_COVERS = {
     webp: "/assets/selected-works/rec-cover-v1.webp",
     png: "/assets/selected-works/rec-cover-v1.png",
   },
-  planer: {
-    avif: "/assets/selected-works/planer-cover-v2.avif",
-    webp: "/assets/selected-works/planer-cover-v2.webp",
-    png: "/assets/selected-works/planer-cover-v2.png",
-    label: "Pläner",
+  bydenisovna: {
+    avif: "/assets/selected-works/bydenisovna-cover-v1.avif",
+    webp: "/assets/selected-works/bydenisovna-cover-v1.webp",
+    png: "/assets/selected-works/bydenisovna-cover-v1.png",
   },
   beautybomb: {
     avif: "/assets/selected-works/beautybomb-delivery-cover-v1.avif",
@@ -49,11 +48,11 @@ function previewLabel(index) {
 
 const PORTFOLIO_MEDIA_WARMUP = [
   {
-    sources: Object.values(PROJECT_COVERS.rec),
+    sources: Object.values(PROJECT_COVERS.bydenisovna),
     priority: "low",
   },
   {
-    sources: Object.values(PROJECT_COVERS.planer),
+    sources: Object.values(PROJECT_COVERS.rec),
     priority: "low",
   },
   {
@@ -527,11 +526,6 @@ function WorkCasePreview({
             <span className="work-case__preview-note">{copy.works.previewNote}</span>
           </>
         )}
-        {cover?.label ? (
-          <span className="work-case__cover-title" aria-hidden="true">
-            {cover.label}
-          </span>
-        ) : null}
       </span>
       {!isPreviewOnly ? (
         <span className="work-case__open-label" aria-hidden="true">

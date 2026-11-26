@@ -1274,7 +1274,6 @@ a {
   --work-case-green: #2aa66b;
   --work-case-yellow: #e5bd36;
   --work-case-red: #e24c45;
-  --work-case-orange: #f07f32;
   --selected-works-background: #e8e8e8;
   --selected-title-size: clamp(5.75rem, min(12vw, 19svh), 11.5rem);
   --selected-mascot-size: clamp(15rem, min(27vw, 35svh), 23rem);
@@ -1560,8 +1559,8 @@ a {
   background: var(--work-case-red);
 }
 
-.work-case--orange {
-  background: var(--work-case-orange);
+.work-case--blue {
+  background: #7ca2ca;
 }
 
 .work-case--soon {
@@ -1694,25 +1693,6 @@ a {
 .work-case__cover-image {
   object-fit: cover;
   object-position: 50% 50%;
-}
-
-.work-case__preview-canvas--cover[data-cover="planer"] {
-  background: #41243a;
-}
-
-.work-case__cover-title {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: #ffc7c8;
-  font-family: var(--font-display);
-  font-size: clamp(3rem, 8.8vw, 10.25rem);
-  font-weight: 600;
-  letter-spacing: -0.08em;
-  line-height: 1;
-  pointer-events: none;
 }
 
 .work-case__preview-file,
